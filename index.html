@@ -17,7 +17,7 @@
         h1 { font-family: 'Oswald', sans-serif; font-weight: 700; color: #7A4236; text-align: center; letter-spacing: 4px; margin-bottom: 10px; }
         h2 { font-family: 'Playfair Display', serif; color: #7A4236; text-align: center; }
         h3 { font-family: 'Playfair Display', serif; color: #7A4236; border-bottom: 2px solid #9DC4E8; padding-bottom: 4px; }
-        .menu { text-align: center; background-color: #F7F1E5; border-top: 1px solid #3B2822; border-bottom: 1px solid #3B2822; padding: 8px; }
+        .menu { text-align: center; background-color: #F7F1E5; border-top: 1px solid #7A4236; border-bottom: 1px solid #7A4236; padding: 8px; }
         .menu a { color: #3B2822; text-decoration: none; margin: 0 15px; font-family: 'Poppins', sans-serif; font-size: 13px; }
         .menu a:hover { text-decoration: underline; }
         td { text-align: center; vertical-align: top; padding: 10px; font-family: 'Poppins', sans-serif; font-size: 13px; }
@@ -26,7 +26,12 @@
         .portada { width: 150px; height: 225px; border: 1px solid #3B2822; }
         .portada:hover { border: 3px solid #7A4236; }
         p { line-height: 1.5; }
-        /* recomendacion del mes */
+        /* imagen para elfondo */
+        .encabezado { background-image: linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)), url("imagenes/inicio.jpg"); background-size: cover; background-position: center 48%; padding-top: 30px; width: 100%; }
+        .encabezado h1 { margin-top: 0; margin-bottom: 30px; }
+        .encabezado .menu { background-color: rgba(247, 241, 229, 0.85); }
+        .pie { background-image: linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)), url("imagenes/inicio.jpg"); background-size: cover; background-position: center bottom; height: 70px; margin-top: 30px; border-top: 1px solid #7A4236; }
+        /* recomendacion mes */
         .recomendacion { background-color: #9DC4E8; border-radius: 10px; padding: 25px; margin: 40px 0 20px 0; text-align: center; }
         .recomendacion h2 { margin-top: 0; }
         .recomendacion p { text-align: left; }
@@ -36,18 +41,19 @@
     </style>
 </head>
 <body>
+<header class="encabezado">
+<h1>EL ESTANTE COMÚN</h1>
+
+<nav class="menu">
+    <a href="index.html">INICIO</a>
+    <a href="terror.html">TERROR</a>
+    <a href="romance.html">ROMANCE</a>
+    <a href="fantasia.html">FANTASÍA</a>
+    <a href="ciencia-ficcion.html">CIENCIA FICCIÓN</a>
+    <a href="nosotras.html">NOSOTRAS</a>
+</nav>
+</header>
 <main class="hoja">
-
-    <h1>EL ESTANTE COMÚN</h1>
-
-    <nav class="menu">
-        <a href="index.html">INICIO</a>
-        <a href="terror.html">TERROR</a>
-        <a href="romance.html">ROMANCE</a>
-        <a href="fantasia.html">FANTASÍA</a>
-        <a href="ciencia-ficcion.html">CIENCIA FICCIÓN</a>
-        <a href="nosotras.html">NOSOTRAS</a>
-    </nav>
 
     <h2>¿Buscas tu próxima lectura?</h2>
     <p style="text-align: center;">Un espacio hecho por dos lectoras y amigas universitarias que comparten sus recomendaciones donde exploramos mundos de fantasía, ciencia ficción, romance y terror.</p>
@@ -90,5 +96,6 @@
     </section>
 
 </main>
+<footer class="pie"></footer>
 </body>
 </html>
