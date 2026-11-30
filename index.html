@@ -13,7 +13,7 @@
            #F7F1E5 crema - barra del menu
            #9DC4E8 azul - recuadros */
         body { background-color: #FFFFFF; color: #3B2822; font-family: 'Poppins', sans-serif; margin: 0; }
-        .hoja { width: 800px; margin: 0 auto; padding: 20px; }
+        .hoja { max-width: 800px; margin: 0 auto; padding: 20px; }
         h1 { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 55px; color: #7A4236; text-align: center; letter-spacing: 4px; margin-bottom: 10px; }
         h2 { font-family: 'Playfair Display', serif; color: #7A4236; text-align: center; }
         h3 { font-family: 'Playfair Display', serif; color: #7A4236; border-bottom: 2px solid #9DC4E8; padding-bottom: 4px; }
@@ -38,6 +38,18 @@
         .destacado { color: #7A4236; font-weight: bold; }
         .recomendacion .puntaje { text-align: center; font-size: 18px; }
         .video { border: none; }
+        /* para celular */
+        @media (max-width: 600px) {
+            .hoja { padding: 10px; }
+            h1 { font-size: 30px; letter-spacing: 2px; }
+            .menu a { margin: 0 6px; display: inline-block; }
+            table, tbody { display: block; text-align: center; }
+            tr { display: inline; }
+            td { display: inline-block; }
+            .portada { width: 100px; height: 150px; }
+            iframe { max-width: 100%; }
+            .recomendacion { padding: 12px; }
+        }
     </style>
 </head>
 <body>

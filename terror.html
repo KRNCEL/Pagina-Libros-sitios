@@ -7,7 +7,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         body { background-color: #FFFFFF; color: #3B2822; font-family: 'Poppins', sans-serif; margin: 0; }
-        .hoja { width: 800px; margin: 0 auto; padding: 20px; }
+        .hoja { max-width: 800px; margin: 0 auto; padding: 20px; }
         h1 { font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 55px; color: #7A4236; text-align: center; letter-spacing: 4px; margin-bottom: 10px; }
         h2 { font-family: 'Playfair Display', serif; color: #7A4236; text-align: center; }
         h3 { font-family: 'Playfair Display', serif; color: #7A4236; border-bottom: 2px solid #9DC4E8; padding-bottom: 4px; }
@@ -25,6 +25,17 @@
         .encabezado h1 { margin-top: 0; margin-bottom: 30px; }
         .encabezado .menu { background-color: rgba(247, 241, 229, 0.85); }
         .pie { background-image: url("imagenes/pie.jpg"); background-size: cover; background-position: center; height: 70px; margin-top: 30px; border-top: 1px solid #7A4236; }
+        /* para celular */
+        @media (max-width: 600px) {
+            .hoja { padding: 10px; }
+            h1 { font-size: 30px; letter-spacing: 2px; }
+            .menu a { margin: 0 6px; display: inline-block; }
+            table, tbody { display: block; text-align: center; }
+            tr { display: inline; }
+            td { display: inline-block; }
+            .portada { width: 100px; height: 150px; }
+            iframe { max-width: 100%; }
+        }
     </style>
 </head>
 <body>
